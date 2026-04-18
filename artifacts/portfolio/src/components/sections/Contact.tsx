@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Phone, MapPin } from "lucide-react";
+import { Mail, Linkedin, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Contact() {
@@ -69,16 +69,6 @@ export function Contact() {
               </div>
             </div>
             
-            <div className="flex flex-col items-center gap-3">
-              <div className="p-3 bg-card border border-border rounded-full text-primary">
-                <Phone size={24} />
-              </div>
-              <div>
-                <h4 className="font-semibold text-foreground">Phone</h4>
-                <p className="text-muted-foreground text-sm">+91 8438059948</p>
-              </div>
-            </div>
-
             <div className="flex flex-col items-center gap-3">
               <div className="p-3 bg-card border border-border rounded-full text-primary">
                 <Mail size={24} />
