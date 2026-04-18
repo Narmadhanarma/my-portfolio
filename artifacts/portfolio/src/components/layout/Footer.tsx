@@ -35,7 +35,9 @@ export function Footer() {
               <Mail size={20} />
             </a>
             <a
-              href="#"
+              href="https://github.com/Narmadhanarma/openXcert"
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 bg-background border border-border rounded-full text-muted-foreground hover:text-secondary hover:border-secondary transition-all hover:-translate-y-1"
               aria-label="GitHub"
             >

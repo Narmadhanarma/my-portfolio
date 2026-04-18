@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Mail, Linkedin, MapPin } from "lucide-react";
+import { Mail, Linkedin, MapPin, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const contactInfo = [
@@ -9,6 +9,20 @@ const contactInfo = [
     label: "Email",
     value: "devimnarmadha@gmail.com",
     href: "mailto:devimnarmadha@gmail.com",
+  },
+  {
+    icon: <Linkedin size={20} />,
+    label: "LinkedIn",
+    value: "narmadhadevi-m",
+    href: "https://www.linkedin.com/in/narmadhadevi-m-0a6763287",
+    external: true,
+  },
+  {
+    icon: <Github size={20} />,
+    label: "GitHub",
+    value: "Narmadhanarma",
+    href: "https://github.com/Narmadhanarma/openXcert",
+    external: true,
   },
   {
     icon: <MapPin size={20} />,
@@ -70,6 +84,17 @@ export function Contact() {
             <Linkedin className="mr-2 h-5 w-5 text-[#0077b5]" />
             Connect on LinkedIn
           </Button>
+          <Button
+            size="lg"
+            variant="outline"
+            className="border-border text-foreground hover:bg-secondary/10 hover:border-secondary font-semibold px-8 h-14 rounded-full text-base"
+            onClick={() =>
+              window.open("https://github.com/Narmadhanarma/openXcert", "_blank")
+            }
+          >
+            <Github className="mr-2 h-5 w-5" />
+            View GitHub
+          </Button>
         </motion.div>
 
         {/* Contact Info Cards */}
@@ -78,7 +103,7 @@ export function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.25 }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-4 border-t border-border/40 pt-12"
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-border/40 pt-12"
         >
           {contactInfo.map((item, i) => (
             <motion.div
@@ -87,22 +112,24 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 + i * 0.08 }}
-              className="flex flex-col items-center gap-3 bg-card border border-border/50 rounded-2xl p-6 hover:border-primary/30 transition-colors"
+              className="flex flex-col items-center gap-3 bg-card border border-border/50 rounded-2xl p-5 hover:border-primary/30 transition-colors"
             >
               <div className="p-3 bg-primary/10 text-primary rounded-full border border-primary/20">
                 {item.icon}
               </div>
               <div className="text-center">
-                <h4 className="font-semibold text-foreground text-sm">{item.label}</h4>
+                <h4 className="font-semibold text-foreground text-xs uppercase tracking-wider mb-1">{item.label}</h4>
                 {item.href ? (
                   <a
                     href={item.href}
-                    className="text-muted-foreground text-sm hover:text-primary transition-colors mt-1 block"
+                    target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
+                    className="text-muted-foreground text-xs hover:text-primary transition-colors break-all"
                   >
                     {item.value}
                   </a>
                 ) : (
-                  <p className="text-muted-foreground text-sm mt-1">{item.value}</p>
+                  <p className="text-muted-foreground text-xs">{item.value}</p>
                 )}
               </div>
             </motion.div>
