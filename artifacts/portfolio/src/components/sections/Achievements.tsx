@@ -1,32 +1,53 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Trophy, Award, Star } from "lucide-react";
+import { Trophy, Award, Star, Palette, Users } from "lucide-react";
 
 const achievements = [
   {
-    icon: <Trophy className="w-8 h-8" />,
+    icon: <Award className="w-7 h-7" />,
+    title: "MS Coder Award",
+    event: "Excellence in Coding & Technical Skills",
+    issuer: "MCA Zeal Club, Fatima College (Autonomous)",
+    color: "from-primary/20 to-cyan-500/5",
+    iconColor: "text-primary",
+    borderColor: "border-primary/30",
+  },
+  {
+    icon: <Trophy className="w-7 h-7" />,
     title: "2nd Place",
     event: "Web Development Competition",
-    location: "PSNA College of Engineering and Technology",
+    issuer: "PSNA College of Engineering and Technology",
     color: "from-yellow-500/20 to-amber-500/5",
-    iconColor: "text-yellow-500"
+    iconColor: "text-yellow-400",
+    borderColor: "border-yellow-400/30",
   },
   {
-    icon: <Award className="w-8 h-8" />,
-    title: `"MS Coder Award"`,
-    event: "Excellence in Coding & Technical Skills",
-    location: "MCA Zeal Club, Fatima College",
-    color: "from-primary/20 to-cyan-500/5",
-    iconColor: "text-primary"
-  },
-  {
-    icon: <Star className="w-8 h-8" />,
+    icon: <Star className="w-7 h-7" />,
     title: "Campus Ambassador",
-    event: "Leadership & Representation",
-    location: "Tarcin Robotics",
+    event: "Brand Leadership & Industry Outreach",
+    issuer: "Tarcin Robotics",
     color: "from-secondary/20 to-purple-500/5",
-    iconColor: "text-secondary"
-  }
+    iconColor: "text-secondary",
+    borderColor: "border-secondary/30",
+  },
+  {
+    icon: <Palette className="w-7 h-7" />,
+    title: "Innovative Designer Recognition",
+    event: "Outstanding Design Contribution",
+    issuer: "WingFi Club, BCA Dept., Fatima College (Autonomous)",
+    color: "from-pink-500/20 to-rose-500/5",
+    iconColor: "text-pink-400",
+    borderColor: "border-pink-400/30",
+  },
+  {
+    icon: <Users className="w-7 h-7" />,
+    title: "Decoration Committee Member",
+    event: "Event Planning, Design & Execution",
+    issuer: "Fatima College (Autonomous) — 2022–2023",
+    color: "from-green-500/20 to-emerald-500/5",
+    iconColor: "text-green-400",
+    borderColor: "border-green-400/30",
+  },
 ];
 
 export function Achievements() {
@@ -38,7 +59,7 @@ export function Achievements() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mb-16 text-center flex flex-col items-center"
+          className="mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
             <span className="text-primary">06.</span> Achievements
@@ -46,26 +67,24 @@ export function Achievements() {
           <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full" />
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {achievements.map((item, index) => (
             <motion.div
               key={index}
-              initial={{ opacity: 0, scale: 0.95, y: 20 }}
-              whileInView={{ opacity: 1, scale: 1, y: 0 }}
+              initial={{ opacity: 0, y: 20, scale: 0.97 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className={`bg-gradient-to-br ${item.color} border border-border p-8 rounded-2xl flex flex-col items-center text-center relative overflow-hidden group`}
+              transition={{ duration: 0.4, delay: index * 0.08 }}
+              className={`bg-gradient-to-br ${item.color} border ${item.borderColor} p-6 rounded-2xl flex items-start gap-4 group hover:scale-[1.02] transition-transform duration-300`}
             >
-              <div className={`mb-6 p-4 bg-background rounded-full border border-border/50 shadow-lg ${item.iconColor} group-hover:scale-110 transition-transform duration-300`}>
+              <div className={`shrink-0 p-3 bg-background rounded-xl border border-border/50 shadow-md ${item.iconColor} group-hover:scale-110 transition-transform duration-300`}>
                 {item.icon}
               </div>
-              
-              <h3 className="text-xl font-bold text-foreground mb-2">{item.title}</h3>
-              <p className="text-muted-foreground font-medium mb-1">{item.event}</p>
-              <p className="text-sm text-muted-foreground/80 mt-auto pt-4">{item.location}</p>
-              
-              {/* Shine effect */}
-              <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/5 to-transparent group-hover:animate-[shimmer_1.5s_infinite]" />
+              <div>
+                <h3 className="text-base font-bold text-foreground leading-tight">{item.title}</h3>
+                <p className="text-sm text-muted-foreground mt-1">{item.event}</p>
+                <p className="text-xs text-muted-foreground/70 mt-2 leading-relaxed">{item.issuer}</p>
+              </div>
             </motion.div>
           ))}
         </div>
