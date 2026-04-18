@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -40,7 +41,6 @@
   --color-destructive-border: var(--destructive-border);
 
   --font-sans: "Inter", sans-serif;
-  --font-serif: Georgia, serif;
   --font-mono: "Fira Code", monospace;
 
   --radius-sm: calc(var(--radius) - 4px);
@@ -50,43 +50,55 @@
 }
 
 :root, .dark {
-  --background: 222 47% 6%; /* Deep dark midnight navy */
-  --foreground: 210 40% 98%;
+  /* Deep, rich dark background — premium dark navy */
+  --background: 220 40% 5%;
+  --foreground: 210 30% 96%;
 
-  --card: 222 47% 8%;
-  --card-foreground: 210 40% 98%;
-  --card-border: 217 33% 17%;
+  --card: 220 35% 8%;
+  --card-foreground: 210 30% 96%;
+  --card-border: 220 25% 14%;
 
-  --popover: 222 47% 6%;
-  --popover-foreground: 210 40% 98%;
-  --popover-border: 217 33% 17%;
+  --popover: 220 40% 5%;
+  --popover-foreground: 210 30% 96%;
+  --popover-border: 220 25% 14%;
 
-  --primary: 199 89% 48%; /* Electric Cyan */
-  --primary-foreground: 222 47% 6%;
+  /* Electric cyan — primary accent */
+  --primary: 196 95% 50%;
+  --primary-foreground: 220 40% 5%;
 
-  --secondary: 262 80% 50%; /* Violet-purple */
-  --secondary-foreground: 210 40% 98%;
+  /* Vibrant violet — secondary accent */
+  --secondary: 265 85% 58%;
+  --secondary-foreground: 210 30% 96%;
 
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20.2% 65.1%;
+  --muted: 220 25% 12%;
+  --muted-foreground: 215 18% 58%;
 
-  --accent: 217 33% 17%;
-  --accent-foreground: 210 40% 98%;
+  --accent: 220 25% 12%;
+  --accent-foreground: 210 30% 96%;
 
-  --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 210 40% 98%;
+  --destructive: 0 65% 48%;
+  --destructive-foreground: 210 30% 96%;
 
-  --border: 217 33% 17%;
-  --input: 217 33% 17%;
-  --ring: 199 89% 48%;
+  --border: 220 22% 14%;
+  --input: 220 22% 14%;
+  --ring: 196 95% 50%;
 
-  --radius: 0.5rem;
+  --radius: 0.625rem;
 
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
+  --button-outline: rgba(255,255,255,0.08);
+  --badge-outline: rgba(255,255,255,0.04);
   --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(255,255,255,0.04);
+  --elevate-2: rgba(255,255,255,0.08);
+
+  /* Computed borders */
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + 9) / alpha);
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + 9) / alpha);
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + 9) / alpha);
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + 9) / alpha);
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + 9) / alpha);
+  --sidebar-primary-border: hsl(var(--primary));
+  --sidebar-accent-border: hsl(var(--accent));
 }
 
 @layer base {
@@ -94,8 +106,40 @@
     @apply border-border;
   }
 
-  body {
-    @apply font-sans antialiased bg-background text-foreground selection:bg-primary/30;
+  html {
     scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground;
+    background-color: hsl(var(--background));
+    /* Subtle radial gradient for depth — premium dark background */
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% -10%, hsl(196 95% 50% / 0.06) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 40% at 90% 20%, hsl(265 85% 58% / 0.05) 0%, transparent 50%),
+      radial-gradient(ellipse 60% 50% at 10% 80%, hsl(196 95% 50% / 0.03) 0%, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background-color: hsl(196 95% 50% / 0.25);
+    color: hsl(var(--foreground));
+  }
+}
+
+/* Section dividers with gradient fade */
+@layer utilities {
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, hsl(var(--border)), transparent);
+  }
+
+  /* Glowing underline for section titles */
+  .section-title-bar {
+    height: 3px;
+    width: 56px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--secondary)));
+    box-shadow: 0 0 12px hsl(var(--primary) / 0.5);
   }
 }

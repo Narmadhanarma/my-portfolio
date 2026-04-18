@@ -65,7 +65,7 @@ export function Skills() {
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
             <span className="text-primary">02.</span> Skills & Arsenal
           </h2>
-          <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full" />
+          <div className="section-title-bar" />
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

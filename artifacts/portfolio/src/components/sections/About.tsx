@@ -31,7 +31,7 @@ export function About() {
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
             <span className="text-primary">01.</span> About Me
           </h2>
-          <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full" />
+          <div className="section-title-bar" />
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
