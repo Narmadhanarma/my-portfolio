@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ChevronUp, Layers, Shield, BookOpen } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const projects = [
   {
@@ -151,21 +151,16 @@ export function Projects() {
   return (
     <section id="projects" className="py-24 relative bg-card/30">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+        <AnimatedSectionHeader number="03." title="Projects" />
+        <motion.p
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
+          transition={{ delay: 0.3 }}
+          className="text-muted-foreground text-lg max-w-2xl -mt-10 mb-12"
         >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">03.</span> Projects
-          </h2>
-          <div className="h-1 w-20 bg-gradient-to-r from-primary to-secondary rounded-full mb-4" />
-          <p className="text-muted-foreground text-lg max-w-2xl">
-            Real-world projects built during internships and independent study. Click "View Case Study" for the full breakdown.
-          </p>
-        </motion.div>
+          Real-world projects built during internships and independent study. Click "View Case Study" for the full breakdown.
+        </motion.p>
 
         <div className="grid grid-cols-1 lg:grid-cols-1 gap-8 max-w-4xl">
           {projects.map((project, index) => (

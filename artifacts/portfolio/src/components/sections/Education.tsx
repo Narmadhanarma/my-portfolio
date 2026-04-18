@@ -1,17 +1,18 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { GraduationCap, BookOpen } from "lucide-react";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const education = [
   {
     degree: "Master of Computer Applications (MCA)",
     institution: "Fatima College (Autonomous), Madurai",
     period: "2024 – 2026",
-    status: "Ongoing",
+    status: "Completed",
     icon: <GraduationCap size={22} />,
     iconColor: "text-secondary",
     iconBg: "bg-secondary/15",
-    statusColor: "text-secondary bg-secondary/10 border-secondary/30",
+    statusColor: "text-green-400 bg-green-400/10 border-green-400/30",
     accentGlow: "shadow-secondary/10",
   },
   {
@@ -31,18 +32,7 @@ export function Education() {
   return (
     <section id="education" className="py-24 relative bg-card/20">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">05.</span> Education
-          </h2>
-          <div className="section-title-bar" />
-        </motion.div>
+        <AnimatedSectionHeader number="05." title="Education" />
 
         <div className="flex flex-col gap-5 max-w-3xl">
           {education.map((edu, index) => (

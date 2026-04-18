@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Mail, Linkedin, MapPin, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const contactInfo = [
   {
@@ -41,22 +42,17 @@ export function Contact() {
         <div className="absolute w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[80px] translate-x-40" />
       </div>
 
-      <div className="container mx-auto px-6 md:px-12 max-w-4xl relative z-10 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
+      <div className="container mx-auto px-6 md:px-12 max-w-4xl relative z-10">
+        <AnimatedSectionHeader number="07." title="Get In Touch" />
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-8"
+          transition={{ delay: 0.3 }}
+          className="text-lg text-muted-foreground max-w-2xl -mt-10 mb-12"
         >
-          <p className="text-primary font-mono text-sm uppercase tracking-widest mb-4">07. What's Next?</p>
-          <h2 className="text-4xl md:text-6xl font-extrabold text-foreground mb-6">
-            Get In Touch
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            I'm currently open to new opportunities. Whether you have a project, a question, or just want to connect — my inbox is always open.
-          </p>
-        </motion.div>
+          I'm currently open to new opportunities. Whether you have a project, a question, or just want to connect — my inbox is always open.
+        </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}

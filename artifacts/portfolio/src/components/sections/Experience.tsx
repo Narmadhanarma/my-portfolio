@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Briefcase, Calendar, MapPin, Code2, BarChart2, Terminal, Database, Globe } from "lucide-react";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const experiences = [
   {
@@ -89,18 +90,7 @@ export function Experience() {
   return (
     <section id="experience" className="py-24 relative">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">04.</span> Experience
-          </h2>
-          <div className="section-title-bar" />
-        </motion.div>
+        <AnimatedSectionHeader number="04." title="Experience" />
 
         <div className="relative max-w-3xl">
           {/* Timeline line */}

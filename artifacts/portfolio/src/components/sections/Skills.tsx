@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const categories = [
   {
@@ -47,46 +48,40 @@ const categories = [
 ];
 
 const itemVariants = {
-  hidden: { opacity: 0, scale: 0.85 },
-  visible: { opacity: 1, scale: 1 },
+  hidden: { opacity: 0, scale: 0.8, y: 8 },
+  visible: { opacity: 1, scale: 1, y: 0 },
 };
 
 export function Skills() {
   return (
     <section id="skills" className="py-24 relative">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">02.</span> Skills & Arsenal
-          </h2>
-          <div className="section-title-bar" />
-        </motion.div>
+        <AnimatedSectionHeader number="02." title="Skills & Arsenal" />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {categories.map((category, index) => (
             <motion.div
               key={category.title}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
-              className={`bg-card border ${category.borderColor} p-6 rounded-2xl flex flex-col hover:shadow-lg transition-all duration-300 group`}
+              whileHover={{ y: -4, transition: { duration: 0.2 } }}
+              className={`bg-card border ${category.borderColor} p-6 rounded-2xl flex flex-col hover:shadow-xl hover:shadow-black/20 transition-all duration-300 group`}
             >
-              <div className={`flex items-center gap-2 mb-5 pb-4 border-b border-border/40`}>
-                <div className={`w-2 h-2 rounded-full ${category.color.replace("text-", "bg-")}`} />
-                <h3 className={`text-base font-bold ${category.color} uppercase tracking-widest`}>
+              <div className="flex items-center gap-2 mb-5 pb-4 border-b border-border/40">
+                <motion.div
+                  animate={{ scale: [1, 1.3, 1] }}
+                  transition={{ duration: 2, repeat: Infinity, delay: index * 0.3 }}
+                  className={`w-2.5 h-2.5 rounded-full ${category.color.replace("text-", "bg-")} shadow-[0_0_6px_currentColor]`}
+                />
+                <h3 className={`text-sm font-bold ${category.color} uppercase tracking-widest`}>
                   {category.title}
                 </h3>
               </div>
 
               <motion.div
-                variants={{ hidden: { opacity: 0 }, visible: { opacity: 1, transition: { staggerChildren: 0.05 } } }}
+                variants={{ hidden: { opacity: 0 }, visible: { opacity: 1, transition: { staggerChildren: 0.06 } } }}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true }}
@@ -96,7 +91,8 @@ export function Skills() {
                   <motion.span
                     key={skill}
                     variants={itemVariants}
-                    className={`text-sm px-3 py-1.5 rounded-full border border-border/50 bg-background text-muted-foreground hover:${category.bgAccent} hover:${category.color} hover:border-current transition-all duration-200 cursor-default`}
+                    whileHover={{ scale: 1.05 }}
+                    className="text-sm px-3 py-1.5 rounded-full border border-border/50 bg-background text-muted-foreground hover:text-foreground hover:border-current transition-all duration-200 cursor-default"
                   >
                     {skill}
                   </motion.span>

@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Code2, Database, Layout, Server } from "lucide-react";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const highlights = [
   { icon: <Layout size={20} />, label: "Frontend", detail: "React.js, HTML, CSS, JavaScript", color: "text-primary", bg: "bg-primary/10" },
@@ -21,18 +22,7 @@ export function About() {
   return (
     <section id="about" className="py-24 relative bg-card/50">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">01.</span> About Me
-          </h2>
-          <div className="section-title-bar" />
-        </motion.div>
+        <AnimatedSectionHeader number="01." title="About Me" />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <motion.div
@@ -43,7 +33,7 @@ export function About() {
             className="lg:col-span-7 space-y-6"
           >
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Motivated MCA student with a strong foundation in full-stack development and a growing knowledge of data science.
+              MCA graduate with a strong foundation in full-stack development and growing expertise in data science.
               Proficient in JavaScript, Python, Java, and MERN stack technologies, with hands-on experience through multiple
               internships and real-time projects.
             </p>

@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Trophy, Award, Star, Palette, Users } from "lucide-react";
+import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const achievements = [
   {
@@ -54,18 +55,7 @@ export function Achievements() {
   return (
     <section id="achievements" className="py-24 relative">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            <span className="text-primary">06.</span> Achievements
-          </h2>
-          <div className="section-title-bar" />
-        </motion.div>
+        <AnimatedSectionHeader number="06." title="Achievements" />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {achievements.map((item, index) => (
