@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "zO2VQHi5XhkPF4wciBiG4"
+uri = "file://artifacts/portfolio/public/avatar.png"
+type = "image"
+title = "abstract geometric tech avatar profile"
