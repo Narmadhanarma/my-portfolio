@@ -1,0 +1,73 @@
+NARMADHADEVI M
+Software Developer
+ABOUT ME
+Motivated MCA graduate with a strong foundation in full-stack development and basic
+knowledge of data science. Proficient in Js, Python, Java, and MERN stack technologies, with
+hands-on experience through multiple internships and real-time projects. Skilled in building
+web applications, dashboards, and scalable solutions. Eager to contribute to innovative
+projects and grow as a software developer
++91 8438059948 devimnarmadha@gmail.com Madurai, Tamilnadu
+EDUCATION
+Master of Computer Applications (MCA)
+Fatima College (Autonomous), Madurai | 2024 – 2026
+Fatima College (Autonomous), Madurai | 2021 – 2024
+EXPERIENCE
+Python Intern, WebGApp Solutions, Madurai | July 2023 – September 2023 (3 Months)
+Learned Python fundamentals and applied them to manage and analyze structured data
+using Microsoft Excel, improving data accuracy and organization.
+Django Intern, Futurik Technologies, Madurai | Nov 28, 2023 – Mar 15, 2024 (~4 Months)
+Developed web applications using Django, implementing backend logic, authentication, and
+database integration.
+Python Summer Intern, Tarcin Robotics, Madurai | May 2, 2025 - June 2, 2025 (1 Month)
+Collaborated on real-time Python projects and gained exposure to industry-level codebases
+and workflows.
+Data Science Intern, Tarcin Robotic LLP, Madurai | Jun 2025 – Sep 2025 (3 Months)
+Designed and deployed interactive dashboards using Grafana for real-time data
+visualization.
+MERN Stack Developer Intern, Bsetec, Madurai | Nov 24, 2025 – Apr 10, 2026 (4.5 Months)
+Developed and deployed web applications using React, Node.js, Express.js, and MongoDB.
+SKILLS
+Python, Java
+React.js, Node.js, Express(MERN)
+HTML, CSS, JavaScript, Git
+Mongodb, Postgresql, Oracle(SQL & DB Design)
+UI & Logo Designing
+Software Development
+Bachelor of Computer Applications (BCA)
+Narmadhadevi M portfolio-Narmadhadevi M
+Problem solving & analytical thinking
+Good communication
+Team collaboration & Leadership
+Adaptability & quick learning
+Time management
+English, Tamil
+ACHEIVEMENTS
+PROJECTS
+INSTAGRAM CLONE | Django, HTML, CSS, SQLite
+DESCRIPTION: Developed a social media web application with user authentication, post
+creation, and interaction features, replicating core Instagram functionalities.
+ROLE: Implemented backend logic, database models, and user authentication system
+while ensuring smooth data handling and UI integration.
+EDUCATIONAL MANAGEMENT SYSTEM | Flask, SQLAlchemy, JavaScript, Bootstrap
+DESCRIPTION: Built a web-based platform for managing institutional forms with
+automated email/WhatsApp integration and backup & restore functionality for secure data
+management.
+ROLE: Designed backend architecture, implemented form builder, integrated APIs
+(Twilio), and ensured data security using validation, CSRF protection, and session control.
+OPENCERTX – BLOCKCHAIN CERTIFICATE SYSTEM | Blockchain, MERN Stack, IPFS, QR
+Integration, Ethers.js, Solidity, Metamask
+DESCRIPTION: Developed a blockchain-based certificate verification system using
+cryptographic hashing, QR codes, and smart contracts to ensure secure and tamper-proof
+validation.
+ROLE: Designed fullstack architecture, implemented smart contract logic, integrated
+wallet authentication, and ensured seamless interaction between frontend, backend, and
+blockchain.
+Received "MS Coder Award" from MCA Zeal Club, Fatima College (Autonomous) for
+excellence in coding and technical skills
+Secured 2nd Place in Web Development Competition conducted by PSNA College of
+Engineering and Technology
+Selected as Campus Ambassador forTarcin Robotics
+Awarded Innovative Designer Recognition – WingFi Club, BCA Department, Fatima College
+(Autonomous)
+Served as Decoration Committee Member at Fatima College (Autonomous) (2022 – 2023),
+contributing to event planning, design, and execution
