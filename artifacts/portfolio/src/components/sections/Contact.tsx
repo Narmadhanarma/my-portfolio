@@ -1,15 +1,9 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Mail, Linkedin, MapPin, Phone } from "lucide-react";
+import { Mail, Linkedin, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const contactInfo = [
-  {
-    icon: <Phone size={20} />,
-    label: "Phone",
-    value: "+91 8438059948",
-    href: "tel:+918438059948",
-  },
   {
     icon: <Mail size={20} />,
     label: "Email",
