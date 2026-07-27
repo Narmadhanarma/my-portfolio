@@ -105,8 +105,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 1.3 }}
               className="text-muted-foreground leading-relaxed max-w-xl"
             >
-              MCA graduate with full-stack expertise across MERN, Python, Django, and data science.
-              5 internships. Real products. Always learning.
+              MCA graduate & Assistant Professor at Fatima College — full-stack expertise across MERN, Python, Django, and data science. 5 internships. Real products.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -175,8 +174,8 @@ export function Hero() {
                 transition={{ delay: 1.0, type: "spring", stiffness: 200 }}
                 className="absolute -top-4 -right-2 bg-card border border-border p-3 rounded-xl shadow-xl z-20 flex items-center gap-2"
               >
-                <div className="w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse shadow-[0_0_8px_rgba(74,222,128,0.8)]" />
-                <span className="text-xs font-mono text-muted-foreground">Open to Work</span>
+                <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.9)]" />
+                <span className="text-xs font-mono text-muted-foreground">Asst. Professor</span>
               </motion.div>
 
               {/* Internship count */}

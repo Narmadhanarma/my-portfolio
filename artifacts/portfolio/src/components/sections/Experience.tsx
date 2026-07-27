@@ -1,9 +1,25 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Briefcase, Calendar, MapPin, Code2, BarChart2, Terminal, Database, Globe } from "lucide-react";
+import { Briefcase, Calendar, MapPin, Code2, BarChart2, Terminal, Database, Globe, GraduationCap } from "lucide-react";
 import { AnimatedSectionHeader } from "@/components/ui/AnimatedSectionHeader";
 
 const experiences = [
+  {
+    role: "Assistant Professor",
+    company: "Fatima College (Autonomous)",
+    location: "Madurai",
+    period: "Current",
+    duration: "Full-time",
+    description: [
+      "Teaching in the Department of B.Com (Computer Applications), delivering lectures and mentoring students in computer applications and related subjects.",
+      "Blending industry experience in software development with academic instruction to provide students with practical, real-world insights.",
+    ],
+    tech: ["B.Com (Computer Applications)", "Academic Instruction", "Mentoring"],
+    icon: <GraduationCap size={20} />,
+    iconColor: "text-emerald-400",
+    iconBg: "bg-emerald-400/15",
+    accent: "border-l-emerald-400",
+  },
   {
     role: "MERN Stack Developer Intern",
     company: "Bsetec",
