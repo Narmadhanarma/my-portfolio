@@ -1,22 +1,27 @@
+
 import React from "react";
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 
 interface AnimatedSectionHeaderProps {
   number: string;
   title: string;
 }
 
-const wordVariants = {
+const wordVariants: Variants = {
   hidden: { opacity: 0, y: 28, skewY: 4 },
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
     skewY: 0,
-    transition: { duration: 0.55, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] },
+    transition: {
+      duration: 0.55,
+      delay: i * 0.12,
+      ease: [0.22, 1, 0.36, 1],
+    },
   }),
 };
 
-const numVariants = {
+const numVariants: Variants = {
   hidden: { opacity: 0, x: -20 },
   visible: {
     opacity: 1,
@@ -25,17 +30,25 @@ const numVariants = {
   },
 };
 
-const barVariants = {
+const barVariants: Variants = {
   hidden: { scaleX: 0, opacity: 0 },
   visible: {
     scaleX: 1,
     opacity: 1,
-    transition: { duration: 0.7, delay: 0.4, ease: [0.22, 1, 0.36, 1] },
+    transition: {
+      duration: 0.7,
+      delay: 0.4,
+      ease: [0.22, 1, 0.36, 1],
+    },
   },
 };
 
-export function AnimatedSectionHeader({ number, title }: AnimatedSectionHeaderProps) {
+export function AnimatedSectionHeader({
+  number,
+  title,
+}: AnimatedSectionHeaderProps) {
   const words = title.split(" ");
+
   return (
     <motion.div
       initial="hidden"
@@ -50,6 +63,7 @@ export function AnimatedSectionHeader({ number, title }: AnimatedSectionHeaderPr
         >
           {number}
         </motion.span>
+
         {words.map((word, i) => (
           <motion.span
             key={i}
@@ -61,6 +75,7 @@ export function AnimatedSectionHeader({ number, title }: AnimatedSectionHeaderPr
           </motion.span>
         ))}
       </h2>
+
       <motion.div
         variants={barVariants}
         className="section-title-bar origin-left"
